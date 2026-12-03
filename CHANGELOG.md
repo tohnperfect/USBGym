@@ -3,6 +3,12 @@
 Changes to USB Gym (package `usbg`). Defect IDs (D1 to D12) refer to [ERRATA.md](ERRATA.md), which
 states for each defect what 0.1.0 did, what changed and where the change is checked.
 
+## 2.4.1 (2026-12-03)
+
+### Documentation
+- The README (Install, Notes) names the software versions and the machine behind the reported results. No code,
+  result or protocol file changes.
+
 ## 2.4.0 (2026-11-20)
 
 ### Texture: ONNX Runtime CPU path

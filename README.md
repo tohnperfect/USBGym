@@ -55,6 +55,10 @@ python examples/custom_translator.py
 
 Notes:
 
+- Versions behind the reported results: MuJoCo 3.3.7, Gymnasium 1.0.0, Stable-Baselines3 2.6.0, NumPy 2.1.3
+  and PyTorch 2.12.1 under Python 3.13.13, on one Apple M5 Pro laptop (24 GB of unified memory, 15 CPU
+  cores, macOS on arm64, Apple GPU through PyTorch MPS). On any other stack,
+  `tests/test_vendor_regression.py` checks the pipeline within a stated float tolerance.
 - On Apple Silicon set `PYTORCH_ENABLE_MPS_FALLBACK=1`, so that operators MPS lacks fall back to the
   CPU. The device defaults to MPS when it is available, else the CPU.
 - The extra `plug` installs scikit-image, which the SSIM appearance term of the reward slot needs
@@ -543,7 +547,7 @@ and the software release you used:
   title   = {{USB Gym}: A Gymnasium Testbed for Closed-Loop Ultrasound View Matching},
   author  = {Intharah, Thanapong and Gao, Zhichao and Liu, Yiliang and Dong, Hao},
   year    = {2026},
-  version = {2.4.0},
+  version = {2.4.1},
   doi     = {10.5281/zenodo.23942190},
   url     = {https://github.com/tohnperfect/USBGym},
   license = {Apache-2.0}
